@@ -3,7 +3,7 @@ name: Desplegar CV en GitHub Pages
 on:
   push:
     branches:
-      - redesign # Cambia esto a 'main' cuando hagas el merge final
+      - redesign # Cámbialo a 'main' cuando hagas merge
   workflow_dispatch:
 
 permissions:
@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
@@ -32,7 +32,7 @@ jobs:
           destination: ./_site
 
       - name: Subir artefacto
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
 
   deploy:
     environment:
@@ -43,4 +43,4 @@ jobs:
     steps:
       - name: Desplegar en GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
