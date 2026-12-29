@@ -1,8 +1,5 @@
 
----
-layout: default
-title: Javier Colino Santos - CV
----
+
 
 # Jesús Colino Santos
 
