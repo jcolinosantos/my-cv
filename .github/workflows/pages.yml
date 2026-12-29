@@ -3,7 +3,7 @@ name: Desplegar CV en GitHub Pages
 on:
   push:
     branches:
-      - redesign # Cámbialo a 'main' cuando hagas merge
+      - main
   workflow_dispatch:
 
 permissions:
