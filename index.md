@@ -79,7 +79,7 @@ Desarrollo de un simulador orientado a modelar el comportamiento de un sistema a
 - Evaluación de diferentes escenarios.
 - Automatización del procesamiento.
 
-[Ver proyecto en GitHub](#)
+[Ver proyecto en GitHub](https://github.com/jcolinosantos/EspressoSimulator)
 
 ### Web personal y despliegue cloud
 
@@ -92,7 +92,7 @@ Desarrollo y despliegue de mi web personal utilizando servicios cloud y un flujo
 - Pipeline CI/CD mediante AWS CodePipeline.
 - Documentación del proceso de despliegue.
 
-[Ver proyecto en GitHub](www.github.com/jcolinosantos)
+[Ver proyecto en GitHub](https://github.com/jcolinosantos/my-cv)
 
 ---
 
@@ -172,8 +172,8 @@ Estoy interesado en incorporarme a un equipo tecnológico donde pueda aplicar mi
 Si tienes una oportunidad, un proyecto o simplemente quieres hablar de tecnología, estaré encantado de contactar contigo.
 
 - **Email:** [jcolinosantos@gmail.com](mailto:jcolinosantos@gmail.com)
-- **GitHub:** [Mi perfil de GitHub](www.github.com/jcolinosantos)
-- **LinkedIn:** [Mi perfil de LinkedIn](www.linkedin.com/in/jcolinosantos)
+- **GitHub:** [Mi perfil de GitHub](https://github.com/jcolinosantos)
+- **LinkedIn:** [Mi perfil de LinkedIn](https://linkedin.com/in/jcolinosantos)
 
 ---
 
